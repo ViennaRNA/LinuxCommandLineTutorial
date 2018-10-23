@@ -12,9 +12,7 @@
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 \documentclass[a4paper]{scrreprt}
-\usepackage{polyglossia}
-\setmainlanguage{english}
-\setmainfont{Charis SIL}
+\usepackage[english]{babel}
 
 \usepackage{tabu}
 \usepackage{longtable}
@@ -35,7 +33,7 @@
   \vspace{2cm}
   {\LARGE Dimitri Robl\par}
   \vspace{1cm}
-  \includegraphics[scale=0.6]{../pictures/xkcd456.png}
+  \includegraphics[scale=0.6]{pictures/xkcd456.png}
   \newline
   {CC BY-NC 2.5 by Rendall Monroe\\
   \href{https://creativecommons.org/licenses/by-nc/2.5/legalcode}
@@ -127,7 +125,7 @@ below:
   \item Open VirtualBox.
   \item Click on the ``New" button in the upper left corner.
     \begin{center}
-      \includegraphics[scale=0.35]{../pictures/install_vm01.png}
+      \includegraphics[scale=0.35]{pictures/install_vm01.png}
     \end{center}
   \item Enter a name for your VM, and if this is not automatically
     done select \emph{Type:} → \emph{Linux}, and \emph{Version:} →
@@ -135,7 +133,7 @@ below:
     rchitecture than x86\_64 you have to specify this here as well.}
     Press ``Next".
     \begin{center}
-      \includegraphics[scale=0.40]{../pictures/install_vm02.png}
+      \includegraphics[scale=0.40]{pictures/install_vm02.png}
     \end{center}
   \item Select the amount of memory the VM will have. The best
     value here depends on what you want to do with the VM and how
@@ -144,24 +142,24 @@ below:
     if you want and less if you are very low on physical RAM (i.e. 
     2GiB or less).
     \begin{center}
-      \includegraphics[scale=0.40]{../pictures/install_vm03.png}
+      \includegraphics[scale=0.40]{pictures/install_vm03.png}
     \end{center}
   \item Choose how much disk space to give to your VM. This includes
     several steps:
     \begin{enumerate}
       \item Select ``Create a virtual hard disk now" and press ``Create".
         \begin{center}
-          \includegraphics[scale=0.40]{../pictures/install_vm04.png}
+          \includegraphics[scale=0.40]{pictures/install_vm04.png}
         \end{center}
       \item Leave ``VDI (VirtualBox Disk image)" selected and press
         ``Next".
         \begin{center}
-          \includegraphics[scale=0.40]{../pictures/install_vm05.png}
+          \includegraphics[scale=0.40]{pictures/install_vm05.png}
         \end{center}
       \item Again go with the default ``Dynamically allocated" and 
         and press ``Next".
         \begin{center}
-          \includegraphics[scale=0.40]{../pictures/install_vm06.png}
+          \includegraphics[scale=0.40]{pictures/install_vm06.png}
         \end{center}
       \item You can now change name and location of the file that
         will be the VM's harddisk. If this sounds confusing: What the
@@ -176,13 +174,13 @@ below:
 
         After you are done, click on ``Create".
         \begin{center}
-          \includegraphics[scale=0.40]{../pictures/install_vm07.png}
+          \includegraphics[scale=0.40]{pictures/install_vm07.png}
         \end{center}
     \end{enumerate}
   \item Now you're back to the main screen, which should look 
     something like this:
     \begin{center}
-      \includegraphics[scale=0.40]{../pictures/install_vm08.png}
+      \includegraphics[scale=0.40]{pictures/install_vm08.png}
     \end{center}
     Select you newly created VM and press ``Start".
   \item A pop-up should appear which asks you to select a start-up
@@ -190,7 +188,7 @@ below:
     ISO-file you downloaded earlier (and whose download location you
     should remember ;)).
     \begin{center}
-      \includegraphics[scale=0.50]{../pictures/install_vm09.png}
+      \includegraphics[scale=0.50]{pictures/install_vm09.png}
     \end{center}
     Press the ``Start" button.
 \end{enumerate}
@@ -207,7 +205,7 @@ about:
     blank to disable the \texttt{root} account and use \texttt{sudo}
     instead. We'll discuss the details later.
     \begin{center}
-      \includegraphics[scale=0.35]{../pictures/install_vm10.png}
+      \includegraphics[scale=0.35]{pictures/install_vm10.png}
     \end{center}
   \item If you don't know about disk partitioning leave the defaults
     intact. However, in case you install Debian GNU/Linux on real
@@ -241,15 +239,15 @@ about:
     in the description \texttt{ftp.at.debian.org} is usually a good
     choice.
     \begin{center}
-      \includegraphics[scale=0.40]{../pictures/install_vm11.png}
-      \includegraphics[scale=0.40]{../pictures/install_vm12.png}
+      \includegraphics[scale=0.40]{pictures/install_vm11.png}
+      \includegraphics[scale=0.40]{pictures/install_vm12.png}
     \end{center}
   \item Once you come to the screen ``Software selection" we recommend
     selecting ``Xfce" or ``LXDE" if the VM is on low memory ( <
     2GiB), as these are very light weight GUIs. Otherwise you can
     stick with the default ``Debian desktop environment".
     \begin{center}
-      \includegraphics[scale=0.35]{../pictures/install_vm13.png}
+      \includegraphics[scale=0.35]{pictures/install_vm13.png}
     \end{center}
 \end{enumerate}
 If you run into any problems, use your favorite search engine and
@@ -545,7 +543,7 @@ and the hard things possible!
 
 \begin{figure}[h]
   \centering
-  \includegraphics[scale=0.9]{../pictures/terminal-dec-vt100.jpg}
+  \includegraphics[scale=0.9]{pictures/terminal-dec-vt100.jpg}
   \label{vt100}
   \caption{A DEC VT100 terminal. CC BY-SA \href{https://en.wikipedia.org/wiki/User:ClickRick?rdfrom=commons:User:ClickRick}{ClickRick}}
 \end{figure}
@@ -557,7 +555,7 @@ the on you see in \ref{xfce4-terminal}.
 
 \begin{figure}[h]
   \centering
-  \includegraphics[scale=0.4]{../pictures/xfce4-terminal.png}
+  \includegraphics[scale=0.4]{pictures/xfce4-terminal.png}
   \caption{XFCE's terminal emulator}
   \label{xfce4-terminal}
 \end{figure}
